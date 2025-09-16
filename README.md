@@ -1,8 +1,12 @@
-# Pumpfun smart contract fork implementing all main functionalities
-This repo gives basic understanding on the pumpfun(pump.fun) smart contracts. To get the full codebase of smart contracts, you can contact me in my profile.
+# Pump.fun Smart Contract
+This Pump.fun Smart Contract Fork is a powerful and customizable platform for token creation, market deployment, and liquidity pool management on Raydium.
 
-## USAFun(Original pumpfun smart contract forking)
-The following video shows how USAFun smart contract works. The USAFun smart contract is built by forking original pumpfun smart contract and adding its own features
+This advanced fork of the original Pump.fun smart contract introduces a suite of enhanced features, enabling developers and creators to:
+
+- Launch tokens with customizable properties
+- Manage token authority with fine-grained control
+- Whitelist addresses for exclusive participation
+- Configure and govern liquidity with greater flexibility
 
 ## How Works
 ### 1. Administrative Roles
